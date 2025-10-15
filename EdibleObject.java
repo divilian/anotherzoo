@@ -1,0 +1,3 @@
+interface EdibleObject {
+    int getCalories();
+}
